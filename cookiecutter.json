@@ -1,0 +1,8 @@
+{
+    "author_name": "Galileo Galilei",
+    "author_email": "galileo.galilei@unipd.it",
+    "project_description": "A simple project",
+    "base_python_version": "3.14",
+    "directory_name": "project_proto",
+    "project_slug": "{{ cookiecutter.directory_name|lower|replace(' ', '_') }}"
+}
